@@ -1,0 +1,4 @@
+[project]
+name = "quqew"
+version = "0.1.0"
+description = "Thumb check checks for image metadata (python, single file, no dependencies)"
